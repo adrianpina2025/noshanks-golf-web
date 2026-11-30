@@ -72,11 +72,24 @@
     });
     const result = await response.json().catch(() => ({}));
     if (!response.ok) throw new Error(result.message || "The message could not be sent.");
-    announce(status, result.message || "Thank you. Your information has been received.", "success");
+    const message = result.message || "Thank you. Your information has been received.";
+    announce(status, message, "success");
     document.dispatchEvent(new CustomEvent("ns:form-success", {
       detail: { formType: form.dataset.formType || "general" }
     }));
     form.reset();
+    return message;
+  };
+
+  const showConfirmation = (form, message) => {
+    const confirmation = document.createElement("section");
+    confirmation.className = "form-confirmation";
+    confirmation.tabIndex = -1;
+    confirmation.innerHTML = `<p class="eyebrow">MESSAGE RECEIVED</p><h2>Thank you.</h2><p></p>`;
+    confirmation.querySelector("p:last-child").textContent = message;
+    form.replaceWith(confirmation);
+    confirmation.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "center" });
+    confirmation.focus({ preventScroll: true });
   };
 
   const bindSubmit = (form, status, afterSuccess = () => {}) => {
@@ -90,10 +103,11 @@
       submit.textContent = "Sending…";
       if (status) status.hidden = true;
       try {
-        await submitForm(form, status);
+        const message = await submitForm(form, status);
         afterSuccess();
+        showConfirmation(form, message);
       } catch (error) {
-        announce(status, error?.message || "We could not send this right now. Please try again in a moment.", "error");
+        announce(status, "We could not send this right now. Please try again shortly or use the Contact page.", "error");
       } finally {
         submit.disabled = false;
         submit.innerHTML = original;

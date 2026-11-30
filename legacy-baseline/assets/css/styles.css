@@ -243,6 +243,7 @@ html[data-theme="dark"] .theme-toggle__sun { opacity: 0; transform: rotate(20deg
 
 /* Hero systems */
 .page-hero { min-height: 74vh; display: grid; align-items: stretch; border-bottom: 1px solid var(--line); }
+.page-hero--form { min-height: min(58vh, 620px); }
 .hero-split { display: grid; grid-template-columns: minmax(360px, .9fr) minmax(520px, 1.5fr); min-height: calc(74vh - var(--header-h)); }
 .hero-split__copy { position: relative; z-index: 2; padding: clamp(58px, 7vw, 112px) clamp(28px, 5vw, 88px); display: flex; flex-direction: column; justify-content: center; background: var(--cream); }
 .hero-split__copy::after { content: ""; position: absolute; inset: 0 -90px 0 auto; width: 160px; background: linear-gradient(90deg, var(--cream), transparent); pointer-events: none; z-index: -1; }
@@ -549,7 +550,7 @@ html[data-theme="dark"] .product-stage { filter: brightness(.92); }
 .field label, .fieldset legend { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .field input, .field select, .field textarea {
   width: 100%;
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   border-radius: 0;
   background: var(--paper);
   color: var(--ink);
@@ -569,6 +570,8 @@ html[data-theme="dark"] .product-stage { filter: brightness(.92); }
 .form-status { margin-top: 18px; padding: 14px; border: 1px solid var(--line); }
 .form-status.is-error { border-color: var(--red); color: var(--red); }
 .form-status.is-success { border-color: #2e755d; color: #2e755d; }
+.form-confirmation { border: 1px solid var(--line-strong); background: var(--surface); padding: clamp(28px, 4vw, 52px); box-shadow: var(--shadow-soft); }
+.form-confirmation h2 { font-family: var(--font-display); font-size: 3rem; margin: 12px 0; }
 .honeypot { position: absolute !important; left: -10000px !important; width: 1px !important; height: 1px !important; overflow: hidden !important; }
 
 /* FAQ / help */

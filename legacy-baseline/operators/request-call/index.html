@@ -92,14 +92,14 @@
     </div>
   </div>
 </header>  <main id="main">
-<section class="page-hero">
+<section class="page-hero page-hero--form">
   <div class="hero-split">
     <div class="hero-split__copy">
       <p class="eyebrow">NO SHANKS CONVERSATION</p>
       <h1>Tell us what you want to run with No Shanks.</h1>
       <p class="lead">Whether you organize one group, operate trips, host events or represent a club, share the basics and we will route the conversation around your needs.</p>
       <div class="button-row">
-<a class="button button--primary" href="/operators/request-call/">Request a Call →</a><a class="button button--ghost" href="https://app.noshanks.golf">Open No Shanks <span aria-hidden="true">◉</span></a>      </div>
+<a class="button button--primary" href="#operator-call-form">Request a Call →</a><a class="button button--ghost" href="https://app.noshanks.golf">Open No Shanks <span aria-hidden="true">◉</span></a>      </div>
     </div>
     <div class="hero-split__media">
       <picture class="">
@@ -111,7 +111,7 @@
 </section>
 <section class="section">
   <div class="container-wide form-layout">
-    <form class="form-card reveal" data-multistep-form data-form-type="conversation_request" novalidate>
+    <form id="operator-call-form" class="form-card reveal" method="post" action="/operators/request-call/" data-multistep-form data-form-type="conversation_request" novalidate>
       <div class="form-progress" aria-label="Form progress"><span class="is-active" data-form-progress></span><span data-form-progress></span><span data-form-progress></span></div>
       <div class="honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <section class="form-step" data-form-step>

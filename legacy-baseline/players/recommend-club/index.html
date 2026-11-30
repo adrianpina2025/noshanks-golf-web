@@ -92,7 +92,7 @@
     </div>
   </div>
 </header>  <main id="main">
-<section class="page-hero">
+<section class="page-hero page-hero--form">
   <div class="hero-split">
     <div class="hero-split__copy">
       <p class="eyebrow">RECOMMEND YOUR CLUB</p>
@@ -111,7 +111,7 @@
 </section>
 <section class="section">
   <div class="container-wide form-layout">
-    <form id="recommend-club-form" class="form-card reveal" data-multistep-form data-form-type="club_referral" novalidate>
+    <form id="recommend-club-form" class="form-card reveal" method="post" action="/players/recommend-club/" data-multistep-form data-form-type="club_referral" novalidate>
       <div class="form-progress"><span class="is-active" data-form-progress></span><span data-form-progress></span></div>
       <div class="honeypot"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <section class="form-step" data-form-step><p class="eyebrow">STEP 1 OF 2</p><h2>Tell us about the club.</h2><div class="form-grid"><div class="field"><label for="ref-club-name">Club name *</label><input id="ref-club-name" name="club_name" required></div><div class="field"><label for="ref-club-city">City *</label><input id="ref-club-city" name="city" required></div><div class="field"><label for="ref-club-country">Country *</label><input id="ref-club-country" name="country" required></div><div class="field"><label for="ref-club-site">Club website</label><input id="ref-club-site" type="url" name="club_website"></div><div class="field field--full"><label for="ref-contact">Club contact, if known</label><input id="ref-contact" name="club_contact" placeholder="Name, role or email"></div><div class="field field--full"><label for="ref-reason">Why should the club use No Shanks?</label><textarea id="ref-reason" name="message">I would like our club to use No Shanks for member events, tournaments and golf trips.</textarea></div></div><div class="form-actions"><span></span><button class="button button--primary" type="button" data-form-next>Continue →</button></div></section>
