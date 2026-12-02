@@ -35,7 +35,7 @@
   </script>
   <link rel="stylesheet" href="/assets/css/styles.css?v=persona-led-20260904-destination-crops">
   <link rel="stylesheet" href="/assets/css/persona-v2.css?v=persona-led-20260904-fix09-dark-phone">
-  <script src="/assets/js/site-config.js?v=persona-led-20260902" defer></script>
+  <script src="/assets/js/site-config.js?v=site-config-20261130" defer></script>
   <script src="/assets/js/main.js?v=persona-led-20260902" defer></script>
 <script src="/assets/js/forms.js?v=persona-led-20260902" defer></script>  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://noshanks.golf/#organization","name":"No Shanks","url":"https://noshanks.golf","logo":"https://noshanks.golf/assets/brand/no-shanks-horizontal.png?v=persona-led-20260902","description":"No Shanks connects organizers, players, operators and clubs in one premium platform for planning, delivering, playing and reliving group golf trips and events."},{"@type":"WebPage","@id":"https://noshanks.golf/players/share/#webpage","url":"https://noshanks.golf/players/share/","name":"Send No Shanks to Your Organizer","headline":"Send No Shanks to Your Organizer","description":"Introduce your golf trip or event organizer to No Shanks with one useful email and a direct link to the organizer experience.","isPartOf":{"@type":"WebSite","name":"No Shanks","url":"https://noshanks.golf"},"about":{"@id":"https://noshanks.golf/#organization"}}]}</script>
 </head>
@@ -92,14 +92,14 @@
     </div>
   </div>
 </header>  <main id="main">
-<section class="page-hero">
+<section class="page-hero page-hero--form">
   <div class="hero-split">
     <div class="hero-split__copy">
       <p class="eyebrow">SHARE NO SHANKS</p>
       <h1>Your organizer deserves better than another spreadsheet.</h1>
       <p class="lead">Send a direct introduction to the person planning your next trip or event. We will explain the value clearly and include the No Shanks link.</p>
       <div class="button-row">
-<a class="button button--primary" href="https://app.noshanks.golf">Open No Shanks →</a>      </div>
+<a class="button button--primary" href="#share-form">Send to my organizer →</a>      </div>
     </div>
     <div class="hero-split__media">
       <picture class="">
@@ -111,7 +111,7 @@
 </section>
 <section class="section">
   <div class="container-wide form-layout">
-    <form class="form-card reveal" data-simple-form data-form-type="player_share" novalidate>
+    <form id="share-form" class="form-card reveal" method="post" action="/players/share/" data-simple-form data-form-type="player_share" novalidate>
       <div class="honeypot"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <p class="eyebrow">SEND TO MY ORGANIZER</p><h2>Who should see No Shanks?</h2><p class="form-intro">We will send one email introducing the platform. We will not add your organizer to a marketing list unless they choose to continue.</p>
       <div class="form-grid">

@@ -35,7 +35,7 @@
   </script>
   <link rel="stylesheet" href="/assets/css/styles.css?v=persona-led-20260904-destination-crops">
   <link rel="stylesheet" href="/assets/css/persona-v2.css?v=persona-led-20260904-fix09-dark-phone">
-  <script src="/assets/js/site-config.js?v=persona-led-20260902" defer></script>
+  <script src="/assets/js/site-config.js?v=site-config-20261130" defer></script>
   <script src="/assets/js/main.js?v=persona-led-20260902" defer></script>
 <script src="/assets/js/forms.js?v=persona-led-20260904-fix19-generic-request" defer></script>  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://noshanks.golf/#organization","name":"No Shanks","url":"https://noshanks.golf","logo":"https://noshanks.golf/assets/brand/no-shanks-horizontal.png?v=persona-led-20260902","description":"No Shanks connects organizers, players, operators and clubs in one premium platform for planning, delivering, playing and reliving group golf trips and events."},{"@type":"WebPage","@id":"https://noshanks.golf/operators/request-call/#webpage","url":"https://noshanks.golf/operators/request-call/","name":"Request a Conversation | No Shanks","headline":"Request a Conversation | No Shanks","description":"Request a conversation about using No Shanks for group golf trips, events, clubs, operators, organizers and private groups.","isPartOf":{"@type":"WebSite","name":"No Shanks","url":"https://noshanks.golf"},"about":{"@id":"https://noshanks.golf/#organization"}}]}</script>
 </head>
@@ -92,14 +92,14 @@
     </div>
   </div>
 </header>  <main id="main">
-<section class="page-hero">
+<section class="page-hero page-hero--form">
   <div class="hero-split">
     <div class="hero-split__copy">
-      <p class="eyebrow">NO SHANKS CONVERSATION</p>
-      <h1>Tell us what you want to run with No Shanks.</h1>
-      <p class="lead">Whether you organize one group, operate trips, host events or represent a club, share the basics and we will route the conversation around your needs.</p>
+      <p class="eyebrow">OPERATOR CONVERSATION</p>
+      <h1>Tell us how your operation runs today.</h1>
+      <p class="lead">Share your trips, events, destinations and service priorities so we can discuss a No Shanks experience built around your operation.</p>
       <div class="button-row">
-<a class="button button--primary" href="/operators/request-call/">Request a Call →</a><a class="button button--ghost" href="https://app.noshanks.golf">Open No Shanks <span aria-hidden="true">◉</span></a>      </div>
+<a class="button button--primary" href="#operator-call-form">Request a Call →</a><a class="button button--ghost" href="https://app.noshanks.golf">Open No Shanks <span aria-hidden="true">◉</span></a>      </div>
     </div>
     <div class="hero-split__media">
       <picture class="">
@@ -111,7 +111,7 @@
 </section>
 <section class="section">
   <div class="container-wide form-layout">
-    <form class="form-card reveal" data-multistep-form data-form-type="conversation_request" novalidate>
+    <form id="operator-call-form" class="form-card reveal" method="post" action="/operators/request-call/" data-multistep-form data-form-type="conversation_request" novalidate>
       <div class="form-progress" aria-label="Form progress"><span class="is-active" data-form-progress></span><span data-form-progress></span><span data-form-progress></span></div>
       <div class="honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <section class="form-step" data-form-step>
@@ -120,7 +120,7 @@
           <div class="field"><label for="op-company">Organization or group name *</label><input id="op-company" name="company_name" autocomplete="organization" required></div>
           <div class="field"><label for="op-website">Website or social page</label><input id="op-website" type="url" name="company_website" placeholder="Optional"></div>
           <div class="field"><label for="op-country">Location</label><input id="op-country" name="country" placeholder="City, region or country"></div>
-          <div class="field"><label for="op-type">I am reaching out as *</label><select id="op-type" name="operator_type" required><option value="">Select one</option><option>Organizer or group lead</option><option>Golf trip operator</option><option>Club or venue</option><option>Event or tournament host</option><option>Travel, concierge or hospitality partner</option><option>Player recommending No Shanks</option><option>Other</option></select></div>
+          <div class="field"><label for="op-type">Your operation type *</label><select id="op-type" name="operator_type" required><option value="">Select one</option><option>Golf trip operator</option><option>Event or tournament operator</option><option>Travel, concierge or hospitality partner</option><option>Other operator</option></select></div>
           <div class="field"><label for="op-trips">Group trips or events per year</label><select id="op-trips" name="trips_per_year"><option>1–10</option><option>11–25</option><option>26–50</option><option>51–100</option><option>100+</option></select></div>
           <div class="field"><label for="op-size">Typical group size</label><input id="op-size" name="typical_group_size" placeholder="For example, 8–16 players"></div>
           <div class="field field--full"><label for="op-regions">Destination, club or region involved</label><textarea id="op-regions" name="destinations_served" placeholder="Optional. Tell us where the trip, event or group is based if you know it."></textarea></div>

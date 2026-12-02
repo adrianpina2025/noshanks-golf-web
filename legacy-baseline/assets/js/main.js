@@ -329,6 +329,15 @@
     if (option) select.value = option.value;
   }
 
+  function setupActiveNavigation() {
+    const currentPath = window.location.pathname.replace(/index\.html$/, "").replace(/\/?$/, "/");
+    qsa(".desktop-nav a[href]").forEach((link) => {
+      link.classList.remove("is-active");
+      const linkPath = new URL(link.href, window.location.origin).pathname.replace(/index\.html$/, "").replace(/\/?$/, "/");
+      if (linkPath === currentPath) link.classList.add("is-active");
+    });
+  }
+
   function showToast(message) {
     const toast = qs(".toast");
     if (!toast) return;
@@ -354,6 +363,7 @@
     setupCounters();
     setupRequestModal();
     setupTopicPrefill();
+    setupActiveNavigation();
     setupHelpSearch();
     setupCopyButtons();
   });
